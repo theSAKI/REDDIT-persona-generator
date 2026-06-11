@@ -165,7 +165,6 @@ This project fulfills all requirements from the BeyondChats internship assignmen
 - ✅ Provides clear setup and execution instructions
 - ✅ Processes both sample users (kojied, Hungry-Move-6603)
 
-## 👤 Author
-Mohammed Faris Sait
+
 
 
